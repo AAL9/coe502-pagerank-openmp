@@ -1,0 +1,6 @@
+# 4 nodes, 4 edges. Node 3 is dangling (no outgoing edge)
+4 4
+0 1
+0 2
+1 2
+2 3
