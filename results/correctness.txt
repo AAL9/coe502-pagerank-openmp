@@ -1,0 +1,61 @@
+=== test_tiny.txt after 1 iteration (by hand: 0.25 0.14375 0.35625 0.25)
+2.500000000000000e-01
+1.437500000000000e-01
+3.562500000000000e-01
+2.500000000000000e-01
+=== test_tiny.txt
+Iterations       : 72
+Final max change : 9.589679e-11
+Sum of ranks     : 1.000000000000
+  1 threads, static : 4 ranks compared, max difference 0.000e+00 -> PASS
+  1 threads, dynamic: 4 ranks compared, max difference 0.000e+00 -> PASS
+  2 threads, static : 4 ranks compared, max difference 0.000e+00 -> PASS
+  2 threads, dynamic: 4 ranks compared, max difference 0.000e+00 -> PASS
+  4 threads, static : 4 ranks compared, max difference 0.000e+00 -> PASS
+  4 threads, dynamic: 4 ranks compared, max difference 0.000e+00 -> PASS
+  8 threads, static : 4 ranks compared, max difference 0.000e+00 -> PASS
+  8 threads, dynamic: 4 ranks compared, max difference 0.000e+00 -> PASS
+  16 threads, static : 4 ranks compared, max difference 0.000e+00 -> PASS
+  16 threads, dynamic: 4 ranks compared, max difference 0.000e+00 -> PASS
+=== test_dangling.txt
+Iterations       : 34
+Final max change : 3.136587e-11
+Sum of ranks     : 1.000000000000
+  1 threads, static : 4 ranks compared, max difference 0.000e+00 -> PASS
+  1 threads, dynamic: 4 ranks compared, max difference 0.000e+00 -> PASS
+  2 threads, static : 4 ranks compared, max difference 0.000e+00 -> PASS
+  2 threads, dynamic: 4 ranks compared, max difference 0.000e+00 -> PASS
+  4 threads, static : 4 ranks compared, max difference 0.000e+00 -> PASS
+  4 threads, dynamic: 4 ranks compared, max difference 0.000e+00 -> PASS
+  8 threads, static : 4 ranks compared, max difference 0.000e+00 -> PASS
+  8 threads, dynamic: 4 ranks compared, max difference 0.000e+00 -> PASS
+  16 threads, static : 4 ranks compared, max difference 0.000e+00 -> PASS
+  16 threads, dynamic: 4 ranks compared, max difference 0.000e+00 -> PASS
+=== ../data/pr_u10k_100k.txt
+Iterations       : 13
+Final max change : 5.227491e-11
+Sum of ranks     : 1.000000000000
+  1 threads, static : 10000 ranks compared, max difference 0.000e+00 -> PASS
+  1 threads, dynamic: 10000 ranks compared, max difference 0.000e+00 -> PASS
+  2 threads, static : 10000 ranks compared, max difference 0.000e+00 -> PASS
+  2 threads, dynamic: 10000 ranks compared, max difference 0.000e+00 -> PASS
+  4 threads, static : 10000 ranks compared, max difference 0.000e+00 -> PASS
+  4 threads, dynamic: 10000 ranks compared, max difference 0.000e+00 -> PASS
+  8 threads, static : 10000 ranks compared, max difference 0.000e+00 -> PASS
+  8 threads, dynamic: 10000 ranks compared, max difference 0.000e+00 -> PASS
+  16 threads, static : 10000 ranks compared, max difference 0.000e+00 -> PASS
+  16 threads, dynamic: 10000 ranks compared, max difference 0.000e+00 -> PASS
+=== ../data/pr_s10k_100k.txt
+Iterations       : 16
+Final max change : 8.938539e-11
+Sum of ranks     : 1.000000000000
+  1 threads, static : 10000 ranks compared, max difference 0.000e+00 -> PASS
+  1 threads, dynamic: 10000 ranks compared, max difference 0.000e+00 -> PASS
+  2 threads, static : 10000 ranks compared, max difference 0.000e+00 -> PASS
+  2 threads, dynamic: 10000 ranks compared, max difference 0.000e+00 -> PASS
+  4 threads, static : 10000 ranks compared, max difference 0.000e+00 -> PASS
+  4 threads, dynamic: 10000 ranks compared, max difference 0.000e+00 -> PASS
+  8 threads, static : 10000 ranks compared, max difference 0.000e+00 -> PASS
+  8 threads, dynamic: 10000 ranks compared, max difference 0.000e+00 -> PASS
+  16 threads, static : 10000 ranks compared, max difference 0.000e+00 -> PASS
+  16 threads, dynamic: 10000 ranks compared, max difference 0.000e+00 -> PASS

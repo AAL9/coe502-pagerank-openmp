@@ -1,0 +1,30 @@
+pr_u10k_100k.txt
+  nodes 10000, edges 100000, dangling nodes 0
+  largest in-degree: 24 (node 115)
+  incoming edges of the first quarter of the nodes: 24.9 %
+
+pr_s10k_100k.txt
+  nodes 10000, edges 100000, dangling nodes 0
+  largest in-degree: 2899 (node 0)
+  incoming edges of the first quarter of the nodes: 80.6 %
+
+pr_u100k_1m.txt
+  nodes 100000, edges 1000000, dangling nodes 0
+  largest in-degree: 28 (node 94551)
+  incoming edges of the first quarter of the nodes: 25.0 %
+
+pr_s100k_1m.txt
+  nodes 100000, edges 1000000, dangling nodes 0
+  largest in-degree: 24870 (node 0)
+  incoming edges of the first quarter of the nodes: 84.5 %
+
+pr_u500k_5m.txt
+  nodes 500000, edges 5000000, dangling nodes 0
+  largest in-degree: 28 (node 118325)
+  incoming edges of the first quarter of the nodes: 25.0 %
+
+pr_s500k_5m.txt
+  nodes 500000, edges 5000000, dangling nodes 0
+  largest in-degree: 116136 (node 0)
+  incoming edges of the first quarter of the nodes: 86.3 %
+

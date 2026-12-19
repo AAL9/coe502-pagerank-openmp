@@ -1,0 +1,11 @@
+Sat, Dec 19, 2026 12:22:05 PM
+MINGW64_NT-10.0-26300 Abdulaziz 3.6.10-c770e1b9.x86_64 2026-09-26 06:38 UTC x86_64 Msys
+gcc.exe (Rev4, Built by MSYS2 project) 16.2.0
+Name                      : Intel(R) Core(TM) Ultra 9 185H
+NumberOfCores             : 16
+NumberOfLogicalProcessors : 22
+Microsoft Windows 11 Home
+Memory GB: 15
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+Power mode (plugged in): 00000000-0000-0000-0000-000000000000
+On AC power: True
